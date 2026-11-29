@@ -17,6 +17,18 @@ Hello everyone!
 
 This is my Englsih Blog.
 
+## About me
+
+I'm Evan Windproof.
+
+I'm an independent developer-a rather mysterious one. :D
+
 I will share more higt-quality content with you all int the future.
 
 This's my Chinese blog: <https://evanwindproof.top>
+
+My GitHub: <https://github.com/Evan-Windproof>
+
+GitLab: <https://gitlab.com/Evan-WIndproof>
+
+X: <https://x.com/@evan_windproof>
