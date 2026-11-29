@@ -1,6 +1,6 @@
 ---
 title: 'My Developer Dashboard'
-description: '可以更直观的查看我的仓库更新情况'
+description: 'You can view updates to my repositories more intuitively.'
 date: 2026-11-28
 updated: 2026-11-28
 tags: [GitHUb, open-source, technology]
