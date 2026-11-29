@@ -5,7 +5,7 @@ date: 2026-11-29
 updated: 2026-11-29
 tags: [Archive, Website, OS, MLP]
 category: MLP OS Archive
-slug: mlp-os -archive
+slug: mlp-os-archive
 draft: false
 language: EN
 ---
