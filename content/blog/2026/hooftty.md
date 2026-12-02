@@ -25,6 +25,10 @@ Some kernseed directory names, build flags, and boot-image filenames deliberatel
 
 These internal identifiers are not the user-facing product name.
 
+## Screenshot
+
+![hooftty](https://ik.imagekit.io/lp7vr9041i/blog/OS/hoofTTY1.webp?updatedAt=1795597305300)
+
 ## Future
 
 ### Future Directions (Not Guaranteed)
@@ -44,6 +48,7 @@ For me, HoofTTY is primarily a personal interest project—a learning exercise. 
 That said, I am planning a separate **My Little Pony**-themed operating system called [Liberpony](https://github.com/Evan-Windproof/Liberpony-os).
 
 ## License and Fan-Content Statement
+
 The code original to this repository (including the inherited **Kernseed** codebase) is licensed under the GNU General Public License version 3 (or any later version of your choice—GPL-3.0-or-later). 
 
 Commercial and non-commercial use, modification, and redistribution are permitted, provided that the terms of the GPL are followed. The full text of the GPLv3 can be found in the `LICENSE` file. HoofTTY is a derivative project based on **Kernseed OS**. 
